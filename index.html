@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VortexTech — Desenvolvimento de sistemas, SaaS, automações, refatoração de código, tráfego pago e marketing digital. Transformamos ideias em soluções digitais." />
+  <meta name="theme-color" content="#06060f" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="VortexTech — Soluções Digitais" />
+  <meta property="og:description" content="Transformamos ideias em soluções digitais de alto impacto." />
+  <meta property="og:type" content="website" />
+
+  <title>VortexTech — Soluções Digitais</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       NAVBAR
+       ================================================ -->
+  <header id="navbar" class="navbar" role="banner">
+    <div class="container">
+
+      <!-- Logo -->
+      <a href="#hero" class="navbar__logo" aria-label="VortexTech — início">
+        <div class="navbar__logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        VortexTech
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="navbar__nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#por-que">Por que nós?</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato" class="btn-nav-cta">Fale Conosco</a>
+      </nav>
+
+      <!-- Hamburger -->
+      <button
+        id="hamburger"
+        class="navbar__hamburger"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav id="mobile-menu" class="navbar__mobile-menu" aria-label="Menu mobile">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#por-que">Por que nós?</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Fale Conosco</a>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ================================================
+         HERO
+         ================================================ -->
+    <section id="hero" class="hero" aria-label="Introdução">
+
+      <!-- Animated background -->
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__orb-mid"></div>
+      </div>
+
+      <!-- Particle canvas -->
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container">
+
+        <!-- Badge -->
+        <div class="hero__badge" aria-label="Status">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          Soluções digitais para o futuro
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero__title">
+          Transformamos ideias em
+          <span class="gradient-text">soluções digitais</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero__subtitle">
+          Da concepção ao lançamento, a VortexTech entrega sistemas robustos,
+          automações inteligentes e estratégias de crescimento para impulsionar
+          o seu negócio.
+        </p>
+
+        <!-- CTAs -->
+        <div class="hero__cta">
+          <a href="#contato" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            Fale Conosco
+          </a>
+          <a href="#servicos" class="btn btn-secondary">
+            Ver Serviços
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Scroll hint -->
+        <div class="hero__scroll-hint" aria-hidden="true">
+          <span class="hero__scroll-hint-line"></span>
+          Role para explorar
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================================================
+         SERVIÇOS
+         ================================================ -->
+    <section id="servicos" class="section-services" aria-labelledby="servicos-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-label">O que fazemos</span>
+          <h2 id="servicos-title" class="section-title">
+            Nossos <span class="gradient-text">Serviços</span>
+          </h2>
+          <p class="section-subtitle">
+            Oferecemos um ecossistema completo de soluções tecnológicas e digitais
+            para acelerar o crescimento do seu negócio.
+          </p>
+        </header>
+
+        <div class="services-grid stagger-children">
+
+          <!-- Card 1: Desenvolvimento de Sistemas -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Desenvolvimento de Sistemas</h3>
+            <p class="service-card__desc">
+              Criamos sistemas web e mobile sob medida, escaláveis e seguros, utilizando
+              as tecnologias mais modernas do mercado para atender às necessidades
+              específicas do seu negócio.
+            </p>
+          </article>
+
+          <!-- Card 2: SaaS -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">SaaS &amp; Produtos Digitais</h3>
+            <p class="service-card__desc">
+              Desenvolvemos produtos SaaS completos, do MVP ao produto maduro. Arquitetura
+              multi-tenant, cobrança recorrente, painéis analíticos e integrações
+              prontas para o mercado.
+            </p>
+          </article>
+
+          <!-- Card 3: Automações -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 1 0 10 10"/>
+                <path d="M12 8v4l3 3"/>
+                <path d="M20 2v6h-6"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Automações Inteligentes</h3>
+            <p class="service-card__desc">
+              Automatizamos processos repetitivos com RPA, integrações via API e
+              fluxos com IA, reduzindo custos operacionais e liberando sua equipe
+              para o que realmente importa.
+            </p>
+          </article>
+
+          <!-- Card 4: Refatoração -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Refatoração de Código</h3>
+            <p class="service-card__desc">
+              Analisamos e modernizamos seu código legado, melhorando performance,
+              manutenibilidade e segurança sem interromper a operação do seu negócio.
+            </p>
+          </article>
+
+          <!-- Card 5: Tráfego Pago -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="20" x2="12" y2="10"/>
+                <line x1="18" y1="20" x2="18" y2="4"/>
+                <line x1="6" y1="20" x2="6" y2="16"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Tráfego Pago</h3>
+            <p class="service-card__desc">
+              Gerenciamos campanhas de alta performance no Google Ads, Meta Ads e
+              outras plataformas, maximizando o ROI e gerando leads qualificados
+              para o seu negócio.
+            </p>
+          </article>
+
+          <!-- Card 6: Marketing Digital -->
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Marketing Digital</h3>
+            <p class="service-card__desc">
+              Estratégia de conteúdo, SEO, e-mail marketing e gestão de redes sociais
+              integrados a uma visão orientada por dados para crescimento sustentável
+              da sua marca online.
+            </p>
+          </article>
+
+        </div><!-- /.services-grid -->
+
+      </div>
+    </section>
+
+
+    <!-- ================================================
+         SOBRE
+         ================================================ -->
+    <section id="sobre" class="section-sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="sobre-layout">
+
+          <!-- Left: text -->
+          <div class="sobre-content reveal-left">
+            <span class="section-label">Sobre nós</span>
+            <h2 id="sobre-title" class="sobre-content__title">
+              Tecnologia que
+              <span class="gradient-text">acelera negócios</span>
+            </h2>
+            <p class="sobre-content__text">
+              A VortexTech nasceu da convicção de que tecnologia bem aplicada é o maior
+              diferencial competitivo de qualquer empresa. Fundada por engenheiros e
+              estrategistas apaixonados por inovação, entregamos soluções que unem
+              excelência técnica e visão de negócio.
+            </p>
+            <p class="sobre-content__text">
+              Trabalhamos com startups em estágio inicial, PMEs em crescimento e grandes
+              corporações que precisam modernizar seus sistemas. Cada projeto é tratado
+              com dedicação total e foco em resultados mensuráveis.
+            </p>
+            <div class="sobre-content__cta">
+              <a href="#contato" class="btn btn-primary">
+                Conheça nossa equipe
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: stats -->
+          <div class="sobre-stats stagger-children" aria-label="Estatísticas da empresa">
+
+            <div class="stat-card">
+              <div class="stat-card__value">
+                <span data-count="70" data-suffix="+">0+</span>
+              </div>
+              <div class="stat-card__label">Clientes atendidos</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-card__value">
+                <span data-count="40" data-suffix="+">0+</span>
+              </div>
+              <div class="stat-card__label">Projetos entregues</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-card__value">
+                <span data-count="5" data-suffix="+ anos">0</span>
+              </div>
+              <div class="stat-card__label">De experiência</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-card__value">
+                <span data-count="98" data-suffix="%">0%</span>
+              </div>
+              <div class="stat-card__label">Satisfação dos clientes</div>
+            </div>
+
+          </div><!-- /.sobre-stats -->
+
+        </div><!-- /.sobre-layout -->
+      </div>
+    </section>
+
+
+    <!-- ================================================
+         POR QUE A VORTEXTECH
+         ================================================ -->
+    <section id="por-que" class="section-why" aria-labelledby="porque-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-label">Nossos diferenciais</span>
+          <h2 id="porque-title" class="section-title">
+            Por que a <span class="gradient-text">VortexTech?</span>
+          </h2>
+          <p class="section-subtitle">
+            Não somos apenas uma prestadora de serviços — somos parceiros estratégicos
+            comprometidos com o sucesso do seu negócio.
+          </p>
+        </header>
+
+        <div class="why-grid stagger-children">
+
+          <!-- Card 1 -->
+          <div class="why-card">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <div class="why-card__body">
+              <h3 class="why-card__title">Entrega Rápida e Ágil</h3>
+              <p class="why-card__desc">
+                Metodologia ágil com sprints curtos, entregas incrementais e
+                comunicação transparente. Você acompanha cada etapa do projeto
+                em tempo real.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="why-card">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div class="why-card__body">
+              <h3 class="why-card__title">Segurança e Qualidade</h3>
+              <p class="why-card__desc">
+                Code review rigoroso, testes automatizados, arquitetura segura e
+                práticas de DevSecOps para garantir que seu produto seja robusto
+                e confiável desde o primeiro dia.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="why-card">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <div class="why-card__body">
+              <h3 class="why-card__title">Visão Estratégica Global</h3>
+              <p class="why-card__desc">
+                Combinamos expertise técnica com conhecimento profundo de mercado,
+                entregando soluções que posicionam sua empresa para crescer tanto
+                no Brasil quanto internacionalmente.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="why-card">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div class="why-card__body">
+              <h3 class="why-card__title">Suporte Dedicado</h3>
+              <p class="why-card__desc">
+                Time dedicado e disponível para suporte pós-lançamento, manutenção
+                contínua e evolução do produto. Sua satisfação é nossa métrica
+                mais importante.
+              </p>
+            </div>
+          </div>
+
+        </div><!-- /.why-grid -->
+
+      </div>
+    </section>
+
+
+    <!-- ================================================
+         DEPOIMENTOS
+         ================================================ -->
+    <section id="depoimentos" class="section-testimonials" aria-labelledby="depoimentos-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-label">Depoimentos</span>
+          <h2 id="depoimentos-title" class="section-title">
+            O que nossos <span class="gradient-text">clientes dizem</span>
+          </h2>
+          <p class="section-subtitle">
+            Resultados reais de empresas reais que confiaram na VortexTech
+            para transformar suas operações digitais.
+          </p>
+        </header>
+
+        <div class="testimonials-grid stagger-children">
+
+          <!-- Testimonial 1 -->
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 estrelas">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__quote">
+              A VortexTech transformou completamente nossa operação. O sistema de
+              automação que desenvolveram reduziu nosso tempo de processamento em
+              70% e eliminou erros manuais. O retorno sobre o investimento superou
+              todas as nossas expectativas.
+            </p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">RL</div>
+              <div>
+                <div class="testimonial-card__name">Rafael Lima</div>
+                <div class="testimonial-card__role">CEO — LogisBR Soluções</div>
+              </div>
+            </footer>
+          </blockquote>
+
+          <!-- Testimonial 2 -->
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 estrelas">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__quote">
+              Lançamos nosso SaaS em tempo recorde graças à expertise da equipe
+              VortexTech. O produto chegou ao mercado com uma arquitetura sólida,
+              escalável e já com integrações que normalmente levariam meses para
+              implementar. Parceiros de verdade.
+            </p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">AC</div>
+              <div>
+                <div class="testimonial-card__name">Ana Carolina Souza</div>
+                <div class="testimonial-card__role">Co-fundadora — Nexus Fintech</div>
+              </div>
+            </footer>
+          </blockquote>
+
+          <!-- Testimonial 3 -->
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 estrelas">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__quote">
+              As campanhas de tráfego pago e a estratégia de marketing digital da
+              VortexTech triplicaram nossas conversões em apenas três meses.
+              Profissionalismo, comunicação impecável e resultados que falam por
+              si mesmos. Recomendo sem hesitar.
+            </p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">MP</div>
+              <div>
+                <div class="testimonial-card__name">Marcos Pereira</div>
+                <div class="testimonial-card__role">Diretor Comercial — Vertice E-commerce</div>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div><!-- /.testimonials-grid -->
+
+      </div>
+    </section>
+
+
+    <!-- ================================================
+         CTA SECTION
+         ================================================ -->
+    <section id="contato" class="section-cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-card reveal">
+          <h2 id="cta-title" class="cta-card__title">
+            Pronto para <span class="gradient-text">decolar?</span>
+          </h2>
+          <p class="cta-card__subtitle">
+            Fale com um especialista VortexTech hoje mesmo. Analisamos sua necessidade
+            de forma gratuita e apresentamos a solução ideal para o seu negócio.
+          </p>
+          <div class="cta-card__actions">
+            <a
+              href="https://wa.me/5543996846483?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20VortexTech%20e%20gostaria%20de%20uma%20consultoria."
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <!-- WhatsApp icon -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+              </svg>
+              Falar no WhatsApp
+            </a>
+            <a href="mailto:vortexxtechnologia@gmail.com" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              Enviar E-mail
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================================================
+       FOOTER
+       ================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer__main">
+
+        <!-- Brand column -->
+        <div>
+          <a href="#hero" class="footer__brand-logo navbar__logo" aria-label="VortexTech — início">
+            <div class="navbar__logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            VortexTech
+          </a>
+          <p class="footer__brand-desc">
+            Transformamos ideias em soluções digitais de alto impacto.
+            Tecnologia, estratégia e inovação a serviço do seu crescimento.
+          </p>
+          <div class="footer__social" aria-label="Redes sociais">
+            <!-- Instagram -->
+            <a href="#" class="footer__social-link" aria-label="Instagram da VortexTech" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/vortex-tecnologia-2504163b9/" class="footer__social-link" aria-label="LinkedIn da VortexTech" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <!-- GitHub -->
+            <a href="https://github.com/CaioDevPR" class="footer__social-link" aria-label="GitHub da VortexTech" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </a>
+        <!-- Services column -->
+        <nav aria-label="Links de serviços">
+          <h3 class="footer__col-title">Serviços</h3>
+          <ul class="footer__links">
+            <li><a href="#servicos">Desenvolvimento de Sistemas</a></li>
+            <li><a href="#servicos">SaaS &amp; Produtos Digitais</a></li>
+            <li><a href="#servicos">Automações Inteligentes</a></li>
+            <li><a href="#servicos">Refatoração de Código</a></li>
+            <li><a href="#servicos">Tráfego Pago</a></li>
+            <li><a href="#servicos">Marketing Digital</a></li>
+          </ul>
+        </nav>
+
+        <!-- Company column -->
+        <nav aria-label="Links da empresa">
+          <h3 class="footer__col-title">Empresa</h3>
+          <ul class="footer__links">
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#por-que">Diferenciais</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact column -->
+        <div>
+          <h3 class="footer__col-title">Contato</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="mailto:vortexxtechnologia@gmail.com">
+                vortexxtechnologia@gmail.com
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/5543996846483" target="_blank" rel="noopener noreferrer">
+                +55 (43) 99684-6483
+              </a>
+            </li>
+            <li>
+              <a href="#contato">LondrinaPR — Brasil</a>
+            </li>
+
+          </ul>
+        </div>
+
+      </div><!-- /.footer__main -->
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; 2025 <a href="#hero">VortexTech</a>. Todos os direitos reservados.
+        </p>
+        <p class="footer__tagline">
+          <span class="footer__tagline-dot" aria-hidden="true"></span>
+ 
+          Desenvolvido por <a href="https://wa.me/5543996846483" target="_blank" rel="noopener noreferrer">VortexxTech</a>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
